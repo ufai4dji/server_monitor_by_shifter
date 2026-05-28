@@ -20,7 +20,7 @@ server_monitor
     Клонируйте репозиторий:
     Bash
 
-    git clone https://github.com/ВАШ_НИК/server-monitor.git
+    git clone https://github.com/ufai4dji/server-monitor.git
 
     Запустите программу:
     Bash
